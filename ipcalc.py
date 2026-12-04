@@ -827,5 +827,3 @@ if __name__ == '__main__':
         for test_ip in test_ips:
             print('{0} in network: {1}'.format(test_ip, test_ip in net))
 
-# Deliberate defect for CI testing
-Network.netmask = lambda self: IP("0.0.0.0")
